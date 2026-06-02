@@ -1,0 +1,12 @@
+requests
+python-dotenv
+edge-tts
+kokoro-onnx
+soundfile
+faster-whisper
+Pillow
+fal-client
+elevenlabs
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2

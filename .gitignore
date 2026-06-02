@@ -1,0 +1,60 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+client_secret.json
+token.json
+*credentials*.json
+
+# ── Generated output ──────────────────────────────────────────────────────────
+output/
+
+# ── Temporary pipeline assets ─────────────────────────────────────────────────
+assets/*.mp3
+assets/*.mp4
+assets/*.jpg
+assets/*.jpeg
+assets/*.png
+assets/*.txt
+assets/*.ass
+assets/*.wav
+# Keep the fonts folder
+!assets/fonts/
+!assets/fonts/**
+
+# ── Large model files (download separately) ───────────────────────────────────
+*.onnx
+*.bin
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# ── IDEs ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Test artifacts ────────────────────────────────────────────────────────────
+test_poll.jpg
+check_voices.py
+yt_captions_tmp.ass
