@@ -16,12 +16,12 @@ Output: a **1080×1920 MP4** + a `.txt` file with upload metadata — post it ev
 
 | Platform | Format | Max length | This pipeline |
 |---|---|---|---|
-| YouTube Shorts | 1080×1920 | 60s | ✅ |
-| Instagram Reels | 1080×1920 | 90s | ✅ |
-| TikTok | 1080×1920 | 10 min | ✅ |
-| Facebook Reels | 1080×1920 | 90s | ✅ |
-| Pinterest Idea Pins | 1080×1920 | 60s | ✅ |
-| Snapchat Spotlight | 1080×1920 | 60s | ✅ |
+| YouTube Shorts | 1080×1920 | 60s | Yes |
+| Instagram Reels | 1080×1920 | 90s | Yes |
+| TikTok | 1080×1920 | 10 min | Yes |
+| Facebook Reels | 1080×1920 | 90s | Yes |
+| Pinterest Idea Pins | 1080×1920 | 60s | Yes |
+| Snapchat Spotlight | 1080×1920 | 60s | Yes |
 
 > The video format is identical across all platforms. Upload the same MP4 everywhere.
 
