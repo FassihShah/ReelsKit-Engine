@@ -1,6 +1,6 @@
 # ReelsKit Engine
 
-> **Almost completely free.** The only cost is ~$0.0003 per video for the DeepSeek script call. Every other step — voice, images, video clips, music, captions — runs on free APIs with multiple fallbacks. No subscriptions. No hidden costs.
+> **Almost completely free per video.** Voice, images, video clips, music, and captions all run on free APIs with multiple fallbacks. No subscriptions. No hidden costs. See the [Cost Breakdown](#cost-breakdown) for full details.
 
 A fully automated CLI that turns a topic string into a ready-to-upload vertical short-form video in one command. One run produces a video ready for **YouTube Shorts, Instagram Reels, TikTok, Facebook Reels** — all at once, since they all use the same 1080×1920 format.
 
